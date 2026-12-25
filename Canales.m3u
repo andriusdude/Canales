@@ -75,9 +75,9 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="8.2" tvg-name="France 24 Spanish FR" tvg-id="France24Spanish.fr" group-title="NEWS" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/France24.jpg",France 24 en español
+#DISABLED #EXTINF:-1 tvg-chno="8.2" tvg-name="France 24 Spanish FR" tvg-id="France24Spanish.fr" group-title="NEWS" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/France24.jpg",France 24 en español
 
-http://static.france24.com/live/F24_ES_LO_HLS/live_web.m3u8
+#DISABLED http://static.france24.com/live/F24_ES_LO_HLS/live_web.m3u8
 
 
 
@@ -105,9 +105,9 @@ https://crtvg-europa.flumotion.cloud/playlist_dvr.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="10.1" tvg-id="TVGalicia.ar" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/Television%20de%20Galicia%20America.jpg",TV Galicia America
+#DISABLED #EXTINF:-1 tvg-chno="10.1" tvg-id="TVGalicia.ar" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/Television%20de%20Galicia%20America.jpg",TV Galicia America
 
-https://crtvg-america.flumotion.cloud/playlist.m3u8
+#DISABLED https://crtvg-america.flumotion.cloud/playlist.m3u8
 
 
 
