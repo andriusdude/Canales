@@ -502,37 +502,37 @@ https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manif
 
 #EXTINF:0 tvg-chno="1000" tvg-name="" tvg-id="",Radio Nacional
 
-http://hlsliveamdgl0-lh.akamaihd.net/i/rnerne_1@586398/master.m3u8
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r1_main.m3u8
 
 
 
 #EXTINF:0 tvg-chno="1003" tvg-name="" tvg-id="",Radio Tres
 
-http://hlsliveamdgl0-lh.akamaihd.net/i/rnerne3_1@793568/master.m3u8
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8
 
 
 
-#EXTINF:0 tvg-chno="1005" tvg-name="" tvg-id="",Radio Cinco
+#DISABLED #EXTINF:0 tvg-chno="1005" tvg-name="" tvg-id="",Radio 5
 
-http://hlsliveamdgl0-lh.akamaihd.net/i/rnerne5_1@793570/master.m3u8
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r5_madrid_main.m3u8
 
 
 
 #EXTINF:0 tvg-chno="1006" tvg-name="" tvg-id="",Radio Clásica
 
-http://hlsliveamdgl0-lh.akamaihd.net/i/rnerc_1@586399/master.m3u8
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r2_main.m3u8
 
 
 
 #EXTINF:0 tvg-chno="1007" tvg-name="" tvg-id="",Radio Exterior
 
-http://hlsliveamdgl0-lh.akamaihd.net/i/rneree_1@793572/master.m3u8
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main.m3u8
 
 
 
 #EXTINF:0 tvg-chno="1010" tvg-name="" tvg-id="",Radio Galega
 
-http://195.10.10.206/radiogalega/live.mp3
+https://crtvg-radiogalega-hls.flumotion.cloud/playlist.m3u8
 
 
 
@@ -544,7 +544,7 @@ http://live.radiovoz.es/mp3/stream_santiago.mp3
 
 #EXTINF:0 tvg-chno="1030" tvg-name="" tvg-id="",Onda Cero
 
-http://icecast-streaming.nice264.com/ondacero
+https://atres-live.ondacero.es/live/ondaceroeventos1/master.m3u8
 
 
 
@@ -560,8 +560,8 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp
 
 
 
-#EXTINF:0 tvg-chno="1042" tvg-name="" tvg-id="",Cadena Ser Baixo Miño
+#EXTINF:0 tvg-chno="1042" tvg-name="" tvg-id="",Cadena Ser Ourense
 
-https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_BAIXOMINO.mp3
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_OURENSE.mp3
 
 
