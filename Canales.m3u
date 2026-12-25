@@ -2,15 +2,15 @@
 
 
 
-#DISABLED #EXTINF:-1 tvg-chno="1" tvg-id="LA1.es" tvg-name="LA 1 ES" tvg-country="ES" tvg-language="Spanish" group-title="GENERAL" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/La%201.jpg",La 1
+#EXTINF:-1 tvg-chno="1" tvg-id="LA1.es" tvg-name="LA 1 ES" tvg-country="ES" tvg-language="Spanish" group-title="GENERAL" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/La%201.jpg",La 1
 
-#DISABLED https://ztnr.rtve.es/ztnr/1688877.m3u8
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
 
 
 
 #EXTINF:-1 tvg-chno="2" tvg-id="LA2.es" tvg-name="LA 2 ES" tvg-country="ES" tvg-language="Spanish" group-title="GENERAL" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/La%202.jpg" audio-track="es",La 2
 
-https://ztnr.rtve.es/ztnr/1688885.m3u8
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 
 
 
@@ -40,7 +40,7 @@ https://ztnr.rtve.es/ztnr/1688885.m3u8
 
 
 
-#EXTGRP: Noticias
+#EXTGRP: Canales de Noticias
 
 
 
@@ -50,15 +50,22 @@ https://ztnr.rtve.es/ztnr/1694255.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="7.5" tvg-id="RNE_Radio3.TV" tvg-name="RNE Radio 3" tvg-country="ES" tvg-language="Spanish" group-title="NEWS" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/24%20Horas.jpg",Radio 3
+
+#EXTINF:-1 tvg-chno="7.3" tvg-id="RNE.TV" tvg-name="RNE.TV" tvg-country="ES" tvg-language="Spanish" group-title="NEWS" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/24%20Horas.jpg",Radio Nacional
 
 https://ztnr.rtve.es/ztnr/6982891.m3u8
 
 
 
+#EXTINF:-1 tvg-chno="7.5" tvg-id="RNE_Radio5.TV" tvg-name="RNE_Radio5.TV" tvg-country="ES" tvg-language="Spanish" group-title="NEWS" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/24%20Horas.jpg",Radio 5 RNE
+
+https://ztnr.rtve.es/ztnr/6982917.m3u8
+
+
+
 #EXTINF:-1 tvg-chno="8" tvg-name="Euronews" tvg-id="Euronews.es" group-title="NEWS" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/Euronews.jpg",Euronews
 
-https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8
+https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
 
 
 
@@ -76,13 +83,13 @@ http://static.france24.com/live/F24_ES_LO_HLS/live_web.m3u8
 
 #EXTINF:-1 tvg-chno="9" tvg-name="El Pais" tvg-id="ElPais.es" group-title="NEWS" tvg-logo="X",El Pais
 
-https://d2uerfl96fh0y6.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-98b4w85lugvp4/fast-channel-el-pais/fast-channel-el-pais.m3u8
+https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="9.1" tvg-name="El Confidencial" tvg-id="X.es" group-title="NEWS" tvg-logo="X",El Confidencial
+#EXTINF:-1 tvg-chno="9.1" tvg-name="El Confidencial" tvg-id="ElConfidencial.TV" group-title="NEWS" tvg-logo="X",El Confidencial
 
-https://dgrfwaj8stp69.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hmbd9k13g6zsa/live/fast-channel-elconfidencial/fast-channel-elconfidencial.m3u8
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8
 
 
 
@@ -171,21 +178,20 @@ https://live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
 
 #EXTINF:-1 tvg-chno="16" tvg-id="CanalAndalucia.es" tvg-name="Canal Sur Andalucía ES" tvg-shift="0" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/Canal%20Andalucia.jpg",Canal Andalucia 1
 
-https://live-24-canalsur.interactvty.pro/9bb0f4edcb8946e79f5017ddca6c02b0/26af5488cda642ed2eddd27a6328c93b9c03e9181b9d0a825147a7d978e69202.m3u8
+https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
 
 
 
 #EXTINF:-1 tvg-chno="16.1" tvg-id="CanalAndalucia.es" tvg-name="Canal Sur Andalucía ES" tvg-shift="0" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/Canal%20Andalucia.jpg",Canal Andalucia 2
 
-
-https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
+https://rtva-channel22.flumotion.cloud/playlist.m3u8
 
 
 
 #EXTINF:-1 tvg-chno="16.2" tvg-id="CanalAndalucia.es" tvg-name="Canal Sur Andalucía ES" tvg-shift="0" tvg-logo="https://raw.githubusercontent.com/andriusdude/Canales/master/Logos/Canal%20Andalucia.jpg",Canal Andalucia Noticias
 
 
-https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
+https://rtva-channel42.flumotion.cloud/playlist.m3u8
 
 
 
